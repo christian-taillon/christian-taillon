@@ -19,7 +19,7 @@ I build security tools and contribute to community threat intelligence projects.
 ## `TL;DR`
 
 🔒 Threat response and detection engineering, with a focus on AI agent security<br>
-🏢 Threat Response Engineer at Grand Canyon Education<br>
+🏢 Manager Cyber Security Consulting at Grand Canyon Education<br>
 ☕ Building open-source security tooling with **Dark Roast Cyber**<br>
 🤝 Active with @Dark-Roast-Cyber, @Arizona-Cyber-Threat-Response-Alliance, @CISO-in-a-Box<br>
 🛠️ Experienced in threat intelligence, incident response, SIEM, EDR, and security automation<br>
