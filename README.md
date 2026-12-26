@@ -144,17 +144,17 @@ I build security tools and contribute to community threat intelligence projects.
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C302%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-895%20hrs%2039%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-988%20hrs%2053%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 7,991 Contributions in the Year 2026
+> 🏆 8,697 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 45 Public Repositories 
+> 📜 43 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
@@ -164,35 +164,29 @@ I build security tools and contribute to community threat intelligence projects.
 🕑︎ Time Zone: America/Phoenix
 
 💬 Programming Languages: 
-Other                    66 hrs 15 mins      █████████████████████████   98.38 % 
-Markdown                 24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
-C#                       23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
-Text                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
-Rust                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+Other                    93 hrs 14 mins      █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Claude Code              47 hrs 39 mins      ██████████████████░░░░░░░   70.64 % 
-Opencode Cli             15 hrs 34 mins      ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
-OpenCode                 3 hrs 32 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-Neovim                   39 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
-Antigravity CLI          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+Claude Code              76 hrs 24 mins      ████████████████████░░░░░   81.94 % 
+Opencode Cli             8 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.48 % 
+OpenCode                 7 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
 
 💻 Operating System: 
-Linux                    67 hrs 19 mins      █████████████████████████   100.00 % 
+Linux                    93 hrs 14 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
 Python                   3 repos             █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
+Shell                    2 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 PowerShell               2 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 Rust                     2 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 JavaScript               2 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-TypeScript               2 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 ```
 
 
 
 
- Last Updated on 19/12/2026 23:17:30 UTC
+ Last Updated on 26/12/2026 23:53:38 UTC
 <!--END_SECTION:waka-->
